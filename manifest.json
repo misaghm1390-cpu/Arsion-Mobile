@@ -1,1 +1,12 @@
 
+{
+  "name": "Arsion Assistant",
+  "short_name": "Arsion",
+  "description": "Smart Mobile Assistant for Arsakia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#d4af37",
+  "orientation": "portrait",
+  "lang": "fa"
+}
